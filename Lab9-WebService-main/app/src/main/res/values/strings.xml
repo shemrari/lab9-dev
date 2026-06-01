@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Service de Gestion des etudiants</string>
+    <string name="nom_label">Nom :</string>
+    <string name="prenom_label">Prénom :</string>
+    <string name="ville_label">Ville :</string>
+    <string name="sexe_label">Sexe :</string>
+    <string name="homme">Homme</string>
+    <string name="femme">Femme</string>
+    <string name="ajouter">ADD</string>
+    <string-array name="villes">
+        <item>Marrakech</item>
+        <item>Agadir</item>
+        <item>Casablanca</item>
+        <item>Safi</item>
+        <item>Rabat</item>
+        <item>Tanger</item>
+    </string-array>
+</resources>
